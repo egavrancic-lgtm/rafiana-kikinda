@@ -2,6 +2,16 @@
 <html lang="sr-Latn">
 <head>
 <meta charset="UTF-8">
+<!-- ===== GA4 START ===== -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+try{if(localStorage.getItem('rafianaConsent')==='granted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}
+gtag('js',new Date());
+gtag('config','G-MTHF8GDEB0');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MTHF8GDEB0"></script>
+<!-- ===== GA4 END ===== -->
 <script>if('IntersectionObserver' in window)document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RAFIANA Kikinda | Sirova hrana za pse i mačke</title>
@@ -515,7 +525,7 @@ body.modal-open{overflow:hidden}
 }
 /* ===== BOZICNE SANKE START (za uklanjanje obrisati do "BOZICNE SANKE END") ===== */
 .xmas{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
-.xmas__fly{position:absolute;left:0;bottom:4vh;width:clamp(560px,72vw,1300px);transform:translateX(-110%);visibility:hidden}
+.xmas__fly{position:absolute;left:0;bottom:4vh;transform-origin:50% 60%;width:clamp(560px,72vw,1300px);transform:translateX(-110%);visibility:hidden}
 .xmas__svg{display:block;width:100%;height:auto;overflow:visible}
 .xmas.is-flying .xmas__fly{visibility:visible;animation:xmasFly var(--xmas-dur,10s) linear forwards}
 .xmas__bob{animation:xmasBob 1.6s ease-in-out infinite}
@@ -532,10 +542,19 @@ body.modal-open{overflow:hidden}
 .xmas .tw{transform-origin:50% 50%;animation:xmasTwinkle 1.2s ease-in-out infinite}
 .xmas__ribbon{animation:xmasRibbon .6s linear infinite}.xmas__ribbon.r2{animation-duration:.8s}
 .xmas__trail{filter:drop-shadow(0 0 3px rgba(255,253,252,.9))}
+.xmas__lantern{transform-box:fill-box;transform-origin:50% 0;animation:xmasLantern 1.2s ease-in-out infinite alternate}
+.xmas__glow{transform-box:fill-box;transform-origin:50% 50%;animation:xmasGlow 1s ease-in-out infinite alternate}
+.xmas__bells g{transform-box:fill-box}
+@keyframes xmasLantern{from{transform:rotate(-10deg)}to{transform:rotate(10deg)}}
+@keyframes xmasGlow{from{opacity:.2;transform:scale(.85)}to{opacity:.5;transform:scale(1.15)}}
+.xmas__cat2,.xmas__cat3{transform-box:fill-box;transform-origin:50% 100%}
+.xmas__cat2{animation:xmasNod .9s ease-in-out infinite alternate}
+.xmas__cat3{animation:xmasNod .7s ease-in-out infinite alternate-reverse}
+@keyframes xmasNod{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
 /* animacije rade samo dok sanke lete */
 .xmas:not(.is-flying) *{animation-play-state:paused}
-@keyframes xmasFly{from{transform:translateX(-110%)}to{transform:translateX(100vw)}}
-@keyframes xmasFlyBack{from{transform:translateX(100vw)}to{transform:translateX(-110%)}}
+@keyframes xmasFly{0%{transform:translate(calc(-110.00% + 0.00vw),calc(var(--xmas-rise,-42vh) * 0.0000)) rotate(-0.00deg)}5%{transform:translate(calc(-104.50% + 5.00vw),calc(var(--xmas-rise,-42vh) * 0.0025)) rotate(-0.02deg)}10%{transform:translate(calc(-99.00% + 10.00vw),calc(var(--xmas-rise,-42vh) * 0.0100)) rotate(-0.09deg)}15%{transform:translate(calc(-93.50% + 15.00vw),calc(var(--xmas-rise,-42vh) * 0.0225)) rotate(-0.20deg)}20%{transform:translate(calc(-88.00% + 20.00vw),calc(var(--xmas-rise,-42vh) * 0.0400)) rotate(-0.36deg)}25%{transform:translate(calc(-82.50% + 25.00vw),calc(var(--xmas-rise,-42vh) * 0.0625)) rotate(-0.56deg)}30%{transform:translate(calc(-77.00% + 30.00vw),calc(var(--xmas-rise,-42vh) * 0.0900)) rotate(-0.81deg)}35%{transform:translate(calc(-71.50% + 35.00vw),calc(var(--xmas-rise,-42vh) * 0.1225)) rotate(-1.10deg)}40%{transform:translate(calc(-66.00% + 40.00vw),calc(var(--xmas-rise,-42vh) * 0.1600)) rotate(-1.44deg)}45%{transform:translate(calc(-60.50% + 45.00vw),calc(var(--xmas-rise,-42vh) * 0.2025)) rotate(-1.82deg)}50%{transform:translate(calc(-55.00% + 50.00vw),calc(var(--xmas-rise,-42vh) * 0.2500)) rotate(-2.25deg)}55%{transform:translate(calc(-49.50% + 55.00vw),calc(var(--xmas-rise,-42vh) * 0.3025)) rotate(-2.72deg)}60%{transform:translate(calc(-44.00% + 60.00vw),calc(var(--xmas-rise,-42vh) * 0.3600)) rotate(-3.24deg)}65%{transform:translate(calc(-38.50% + 65.00vw),calc(var(--xmas-rise,-42vh) * 0.4225)) rotate(-3.80deg)}70%{transform:translate(calc(-33.00% + 70.00vw),calc(var(--xmas-rise,-42vh) * 0.4900)) rotate(-4.41deg)}75%{transform:translate(calc(-27.50% + 75.00vw),calc(var(--xmas-rise,-42vh) * 0.5625)) rotate(-5.06deg)}80%{transform:translate(calc(-22.00% + 80.00vw),calc(var(--xmas-rise,-42vh) * 0.6400)) rotate(-5.76deg)}85%{transform:translate(calc(-16.50% + 85.00vw),calc(var(--xmas-rise,-42vh) * 0.7225)) rotate(-6.50deg)}90%{transform:translate(calc(-11.00% + 90.00vw),calc(var(--xmas-rise,-42vh) * 0.8100)) rotate(-7.29deg)}95%{transform:translate(calc(-5.50% + 95.00vw),calc(var(--xmas-rise,-42vh) * 0.9025)) rotate(-8.12deg)}100%{transform:translate(calc(0.00% + 100.00vw),calc(var(--xmas-rise,-42vh) * 1.0000)) rotate(-9.00deg)}}
+@keyframes xmasFlyBack{0%{transform:translate(calc(-0.00% + 100.00vw),calc(var(--xmas-rise,-42vh) * 0.0000)) rotate(0.00deg)}5%{transform:translate(calc(-5.50% + 95.00vw),calc(var(--xmas-rise,-42vh) * 0.0025)) rotate(0.02deg)}10%{transform:translate(calc(-11.00% + 90.00vw),calc(var(--xmas-rise,-42vh) * 0.0100)) rotate(0.09deg)}15%{transform:translate(calc(-16.50% + 85.00vw),calc(var(--xmas-rise,-42vh) * 0.0225)) rotate(0.20deg)}20%{transform:translate(calc(-22.00% + 80.00vw),calc(var(--xmas-rise,-42vh) * 0.0400)) rotate(0.36deg)}25%{transform:translate(calc(-27.50% + 75.00vw),calc(var(--xmas-rise,-42vh) * 0.0625)) rotate(0.56deg)}30%{transform:translate(calc(-33.00% + 70.00vw),calc(var(--xmas-rise,-42vh) * 0.0900)) rotate(0.81deg)}35%{transform:translate(calc(-38.50% + 65.00vw),calc(var(--xmas-rise,-42vh) * 0.1225)) rotate(1.10deg)}40%{transform:translate(calc(-44.00% + 60.00vw),calc(var(--xmas-rise,-42vh) * 0.1600)) rotate(1.44deg)}45%{transform:translate(calc(-49.50% + 55.00vw),calc(var(--xmas-rise,-42vh) * 0.2025)) rotate(1.82deg)}50%{transform:translate(calc(-55.00% + 50.00vw),calc(var(--xmas-rise,-42vh) * 0.2500)) rotate(2.25deg)}55%{transform:translate(calc(-60.50% + 45.00vw),calc(var(--xmas-rise,-42vh) * 0.3025)) rotate(2.72deg)}60%{transform:translate(calc(-66.00% + 40.00vw),calc(var(--xmas-rise,-42vh) * 0.3600)) rotate(3.24deg)}65%{transform:translate(calc(-71.50% + 35.00vw),calc(var(--xmas-rise,-42vh) * 0.4225)) rotate(3.80deg)}70%{transform:translate(calc(-77.00% + 30.00vw),calc(var(--xmas-rise,-42vh) * 0.4900)) rotate(4.41deg)}75%{transform:translate(calc(-82.50% + 25.00vw),calc(var(--xmas-rise,-42vh) * 0.5625)) rotate(5.06deg)}80%{transform:translate(calc(-88.00% + 20.00vw),calc(var(--xmas-rise,-42vh) * 0.6400)) rotate(5.76deg)}85%{transform:translate(calc(-93.50% + 15.00vw),calc(var(--xmas-rise,-42vh) * 0.7225)) rotate(6.50deg)}90%{transform:translate(calc(-99.00% + 10.00vw),calc(var(--xmas-rise,-42vh) * 0.8100)) rotate(7.29deg)}95%{transform:translate(calc(-104.50% + 5.00vw),calc(var(--xmas-rise,-42vh) * 0.9025)) rotate(8.12deg)}100%{transform:translate(calc(-110.00% + 0.00vw),calc(var(--xmas-rise,-42vh) * 1.0000)) rotate(9.00deg)}}
 .xmas.is-back.is-flying .xmas__fly{animation-name:xmasFlyBack}
 .xmas.is-back .xmas__svg{transform:scaleX(-1)}
 @keyframes xmasBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
@@ -549,9 +568,23 @@ body.modal-open{overflow:hidden}
 @keyframes xmasHat{from{transform:rotate(-4deg)}to{transform:rotate(6deg)}}
 @keyframes xmasRibbon{to{stroke-dashoffset:-44}}
 @keyframes xmasTwinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
-@media (max-width:760px){.xmas__fly{bottom:7vh;width:min(190vw,820px)}}
+@media (max-width:760px){.xmas__fly{bottom:7vh;width:min(190vw,820px)}.xmas{--xmas-rise:-30vh}}
 @media (prefers-reduced-motion:reduce){.xmas{display:none}}
 /* ===== BOZICNE SANKE END ===== */
+/* ===== KOLACICI START ===== */
+.consent{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;max-width:560px;margin:0 auto;background:var(--cream);color:var(--brown);border-radius:20px;box-shadow:0 24px 50px -20px rgba(58,36,29,.55);padding:20px 22px;display:flex;align-items:center;gap:18px;border:1px solid var(--line)}
+.consent[hidden]{display:none}
+.consent p{margin:0;font-size:.95rem;line-height:1.5;flex:1}
+.consent__btns{display:flex;gap:10px;flex:none}
+.consent .btn{padding:.8em 1.3em;font-size:.92rem}
+.consent .btn--ghost{background:transparent}
+.consent .btn--ghost:hover{background:var(--brown);color:var(--cream)}
+@media (max-width:620px){
+  .consent{flex-direction:column;align-items:stretch;text-align:center;padding:20px 18px}
+  .consent__btns{flex-direction:column}
+  .consent .btn{width:100%;justify-content:center}
+}
+/* ===== KOLACICI END ===== */
 </style>
 </head>
 <body>
@@ -1108,15 +1141,33 @@ body.modal-open{overflow:hidden}
   <path d="M166 86 C200 80 230 84 256 82" fill="none" stroke="#3A241D" stroke-width="1.8" stroke-linecap="round"/>
   <path d="M256 82 C300 78 330 84 366 82 C410 80 440 84 476 82" fill="none" stroke="#3A241D" stroke-width="1.8" stroke-linecap="round"/>
 
+  <g class="xmas__bells"><g transform="translate(214 83)"><path d="M-4.5 4 a4.5 5 0 0 1 9 0 v2 h1.2 v1.8 h-11.4 v-1.8 h1.2z" fill="#F2C55C" stroke="#3A241D" stroke-width="1.2" stroke-linejoin="round"/><circle cx="0" cy="9" r="1.5" fill="#3A241D"/></g><g transform="translate(236 84)"><path d="M-4.5 4 a4.5 5 0 0 1 9 0 v2 h1.2 v1.8 h-11.4 v-1.8 h1.2z" fill="#F2C55C" stroke="#3A241D" stroke-width="1.2" stroke-linejoin="round"/><circle cx="0" cy="9" r="1.5" fill="#3A241D"/></g><g transform="translate(320 80)"><path d="M-4.5 4 a4.5 5 0 0 1 9 0 v2 h1.2 v1.8 h-11.4 v-1.8 h1.2z" fill="#F2C55C" stroke="#3A241D" stroke-width="1.2" stroke-linejoin="round"/><circle cx="0" cy="9" r="1.5" fill="#3A241D"/></g><g transform="translate(344 82)"><path d="M-4.5 4 a4.5 5 0 0 1 9 0 v2 h1.2 v1.8 h-11.4 v-1.8 h1.2z" fill="#F2C55C" stroke="#3A241D" stroke-width="1.2" stroke-linejoin="round"/><circle cx="0" cy="9" r="1.5" fill="#3A241D"/></g><g transform="translate(428 80)"><path d="M-4.5 4 a4.5 5 0 0 1 9 0 v2 h1.2 v1.8 h-11.4 v-1.8 h1.2z" fill="#F2C55C" stroke="#3A241D" stroke-width="1.2" stroke-linejoin="round"/><circle cx="0" cy="9" r="1.5" fill="#3A241D"/></g><g transform="translate(452 82)"><path d="M-4.5 4 a4.5 5 0 0 1 9 0 v2 h1.2 v1.8 h-11.4 v-1.8 h1.2z" fill="#F2C55C" stroke="#3A241D" stroke-width="1.2" stroke-linejoin="round"/><circle cx="0" cy="9" r="1.5" fill="#3A241D"/></g></g>
   <!-- SANKE -->
   <g class="xmas__sled">
     <path d="M14 128 H150 Q176 128 174 108 Q172 96 162 100" fill="none" stroke="#3A241D" stroke-width="4" stroke-linecap="round"/>
     <path d="M44 112 V128 M126 112 V128" stroke="#3A241D" stroke-width="3.5" stroke-linecap="round"/>
-    <!-- džak sa poklonima -->
-    <path d="M30 82 C24 60 36 42 56 42 C74 42 82 60 76 82 Z" fill="#4F7F52" stroke="#3A241D" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M46 44 C50 38 58 38 62 44" fill="none" stroke="#F6EDE2" stroke-width="2.4" stroke-linecap="round"/>
-    <rect x="58" y="34" width="18" height="16" rx="2" fill="#F6EDE2" stroke="#3A241D" stroke-width="2" transform="rotate(12 67 42)"/>
-    <path d="M67 33 V51" stroke="#B23A2E" stroke-width="3" transform="rotate(12 67 42)"/>
+    <!-- gomila poklona -->
+    <path d="M22 82 C12 56 28 32 52 32 C74 32 82 54 76 82 Z" fill="#4F7F52" stroke="#3A241D" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M38 34 C44 26 58 26 64 34" fill="none" stroke="#F6EDE2" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M30 60 q6 4 12 0 M50 66 q6 4 12 0" fill="none" stroke="#A8B89A" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- slatki štap -->
+    <path d="M24 78 V38 a7 7 0 0 1 14 0 v4" fill="none" stroke="#3A241D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M24 78 V38 a7 7 0 0 1 14 0 v4" fill="none" stroke="#F6EDE2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M24 78 V38 a7 7 0 0 1 14 0 v4" fill="none" stroke="#B23A2E" stroke-width="5" stroke-dasharray="3.5 4"/>
+    <!-- kost poslastica -->
+    <g transform="translate(-14 14) rotate(-62 50 24) scale(.8)" style="transform-box:view-box">
+      <g fill="#3A241D"><circle cx="40" cy="20" r="5.6"/><circle cx="40" cy="28" r="5.6"/><circle cx="60" cy="20" r="5.6"/><circle cx="60" cy="28" r="5.6"/><rect x="40" y="18.6" width="20" height="10.8" rx="2"/></g>
+      <g fill="#F6EDE2"><circle cx="40" cy="20" r="4"/><circle cx="40" cy="28" r="4"/><circle cx="60" cy="20" r="4"/><circle cx="60" cy="28" r="4"/><rect x="40" y="20.4" width="20" height="7.2"/></g>
+    </g>
+    <g><rect x="46" y="50" width="28" height="32" rx="2" fill="#B23A2E" stroke="#3A241D" stroke-width="2"/><rect x="57.8" y="50" width="4.4" height="32" fill="#F6EDE2"/><rect x="46" y="63.44" width="28" height="4" fill="#F6EDE2"/><rect x="46" y="50" width="28" height="32" rx="2" fill="none" stroke="#3A241D" stroke-width="2"/><g><ellipse cx="55.0" cy="48" rx="5.5" ry="3.6" transform="rotate(-25 55.0 48)" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.5"/><ellipse cx="65.0" cy="48" rx="5.5" ry="3.6" transform="rotate(25 65.0 48)" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.5"/><circle cx="60.0" cy="50" r="2.4" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.4"/></g></g>
+    <g transform="rotate(-10 64.0 39.0)"><rect x="54" y="30" width="20" height="18" rx="2" fill="#F6EDE2" stroke="#3A241D" stroke-width="2"/><rect x="61.8" y="30" width="4.4" height="18" fill="#4F7F52"/><rect x="54" y="37.56" width="20" height="4" fill="#4F7F52"/><rect x="54" y="30" width="20" height="18" rx="2" fill="none" stroke="#3A241D" stroke-width="2"/><g><ellipse cx="59.0" cy="28" rx="5.5" ry="3.6" transform="rotate(-25 59.0 28)" fill="#B23A2E" stroke="#3A241D" stroke-width="1.5"/><ellipse cx="69.0" cy="28" rx="5.5" ry="3.6" transform="rotate(25 69.0 28)" fill="#B23A2E" stroke="#3A241D" stroke-width="1.5"/><circle cx="64.0" cy="30" r="2.4" fill="#B23A2E" stroke="#3A241D" stroke-width="1.4"/></g></g>
+    <g><rect x="72" y="58" width="20" height="26" rx="2" fill="#A8B89A" stroke="#3A241D" stroke-width="2"/><rect x="79.8" y="58" width="4.4" height="26" fill="#B23A2E"/><rect x="72" y="68.92" width="20" height="4" fill="#B23A2E"/><rect x="72" y="58" width="20" height="26" rx="2" fill="none" stroke="#3A241D" stroke-width="2"/><g><ellipse cx="77.0" cy="56" rx="5.5" ry="3.6" transform="rotate(-25 77.0 56)" fill="#B23A2E" stroke="#3A241D" stroke-width="1.5"/><ellipse cx="87.0" cy="56" rx="5.5" ry="3.6" transform="rotate(25 87.0 56)" fill="#B23A2E" stroke="#3A241D" stroke-width="1.5"/><circle cx="82.0" cy="58" r="2.4" fill="#B23A2E" stroke="#3A241D" stroke-width="1.4"/></g></g>
+    <g transform="rotate(8 79.0 49.0)"><rect x="72" y="42" width="14" height="14" rx="2" fill="#8B5A3C" stroke="#3A241D" stroke-width="2"/><rect x="76.8" y="42" width="4.4" height="14" fill="#F6EDE2"/><rect x="72" y="47.88" width="14" height="4" fill="#F6EDE2"/><rect x="72" y="42" width="14" height="14" rx="2" fill="none" stroke="#3A241D" stroke-width="2"/><g><ellipse cx="74.0" cy="40" rx="5.5" ry="3.6" transform="rotate(-25 74.0 40)" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.5"/><ellipse cx="84.0" cy="40" rx="5.5" ry="3.6" transform="rotate(25 84.0 40)" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.5"/><circle cx="79.0" cy="42" r="2.4" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.4"/></g></g>
+    <!-- grančica imele na naslonu -->
+    <path d="M22 60 c-8-2-12 4-10 8 c6 0 9-3 10-8z M22 60 c2-8 9-9 12-6 c-2 5-6 7-12 6z" fill="#4F7F52" stroke="#3A241D" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="21" cy="62" r="2.6" fill="#B23A2E" stroke="#3A241D" stroke-width="1"/><circle cx="25" cy="63.5" r="2.3" fill="#B23A2E" stroke="#3A241D" stroke-width="1"/>
+    <!-- narandžasta mačka na poklonima -->
+    <g class="xmas__cat2"><path d="M57 9 C54 0 50 -3 46 -4 M53 2 l-5 1 M71 9 C74 0 78 -3 82 -4 M75 2 l5 1" fill="none" stroke="#8A5A3C" stroke-width="2.6" stroke-linecap="round"/><path d="M52.0 14.4 L47.8 2.4 L58.4 10.1 Z M76.0 14.4 L80.2 2.4 L69.6 10.1 Z" fill="#E3A15C" stroke="#3A241D" stroke-width="2" stroke-linejoin="round"/><path d="M52.0 10.1 L49.9 5.2 L54.8 8.7 Z M76.0 10.1 L78.1 5.2 L73.2 8.7 Z" fill="#F2B8A8"/><circle cx="64" cy="20" r="12" fill="#E3A15C" stroke="#3A241D" stroke-width="2"/><circle cx="59.8" cy="18.6" r="1.6" fill="#3A241D"/><circle cx="68.2" cy="18.6" r="1.6" fill="#3A241D"/><circle cx="60.3" cy="18.1" r="0.6" fill="#fff"/><circle cx="68.7" cy="18.1" r="0.6" fill="#fff"/><path d="M62.6 22.1 h2.8 l-1.4 1.8z" fill="#E07A6E" stroke="#3A241D" stroke-width="1" stroke-linejoin="round"/><path d="M64.0 23.9 q-2.1 2.5 -4.2 1.1 M64.0 23.9 q2.1 2.5 4.2 1.1" fill="none" stroke="#3A241D" stroke-width="1.3" stroke-linecap="round"/><path d="M55.5 22.1 h-6.4 M72.5 22.1 h6.4 M55.5 24.2 l-5.6 2.1 M72.5 24.2 l5.6 2.1" stroke="#3A241D" stroke-width="1" stroke-linecap="round"/><circle cx="57.6" cy="22.8" r="1.6" fill="#E8A79B" opacity=".7"/><circle cx="70.4" cy="22.8" r="1.6" fill="#E8A79B" opacity=".7"/><path d="M60.0 9.0 v4 M64.0 8.0 v5 M68.0 9.0 v4" stroke="#B8702E" stroke-width="1.8" stroke-linecap="round"/><ellipse cx="57" cy="33" rx="4.5" ry="3.4" fill="#E3A15C" stroke="#3A241D" stroke-width="1.6"/><ellipse cx="71" cy="33" rx="4.5" ry="3.4" fill="#E3A15C" stroke="#3A241D" stroke-width="1.6"/></g>
     <!-- mačka -->
     <g class="xmas__cat">
       <path d="M93 46 L87 29 L102 40 Z M127 46 L133 29 L118 40 Z" fill="#A59A8F" stroke="#3A241D" stroke-width="2" stroke-linejoin="round"/>
@@ -1136,12 +1187,26 @@ body.modal-open{overflow:hidden}
       <!-- šapica koja maše -->
       <g class="xmas__paw"><ellipse cx="131" cy="62" rx="5" ry="7" fill="#A59A8F" stroke="#3A241D" stroke-width="2"/></g>
     </g>
+    <!-- mače napred -->
+    <g class="xmas__cat3"><path d="M142.0 62.8 L138.1 51.8 L147.8 58.9 Z M164.0 62.8 L167.9 51.8 L158.2 58.9 Z" fill="#4A3B35" stroke="#3A241D" stroke-width="2" stroke-linejoin="round"/><path d="M142.0 58.9 L140.1 54.4 L144.6 57.6 Z M164.0 58.9 L165.9 54.4 L161.4 57.6 Z" fill="#E8A79B"/><circle cx="153" cy="68" r="11" fill="#4A3B35" stroke="#3A241D" stroke-width="2"/><path d="M146 69 q7 -9 14 0 q0 8 -7 9 q-7 -1 -7 -9z" fill="#F6EDE2"/><path d="M147.2 66.7 q1.9 -1.9 3.9 0 M154.9 66.7 q1.9 -1.9 3.9 0" fill="none" stroke="#3A241D" stroke-width="1.7" stroke-linecap="round"/><path d="M151.7 69.9 h2.6 l-1.3 1.7z" fill="#E07A6E" stroke="#3A241D" stroke-width="1" stroke-linejoin="round"/><path d="M153.0 71.6 q-1.9 2.3 -3.9 1.0 M153.0 71.6 q1.9 2.3 3.9 1.0" fill="none" stroke="#3A241D" stroke-width="1.3" stroke-linecap="round"/><path d="M145.2 69.9 h-5.8 M160.8 69.9 h5.8 M145.2 71.9 l-5.2 1.9 M160.8 71.9 l5.2 1.9" stroke="#F6EDE2" stroke-width="1" stroke-linecap="round"/><circle cx="147.2" cy="70.6" r="1.5" fill="#E8A79B" opacity=".7"/><circle cx="158.8" cy="70.6" r="1.5" fill="#E8A79B" opacity=".7"/><path d="M144 60 C147 46 157 42 167 38 C163 46 162 54 162 60 Z" fill="#4F7F52" stroke="#3A241D" stroke-width="1.8" stroke-linejoin="round"/><circle cx="168" cy="38" r="3.4" fill="#B23A2E" stroke="#3A241D" stroke-width="1.4"/><rect x="142" y="57" width="22" height="6" rx="3" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.5"/></g>
     <!-- telo sanki -->
     <path d="M22 72 Q14 112 42 114 H138 Q160 114 166 94 L172 78 Q152 86 132 84 H62 Q42 84 30 66 Z" fill="#B23A2E" stroke="#3A241D" stroke-width="2.2" stroke-linejoin="round"/>
     <path d="M22 72 Q10 52 24 46 Q36 42 36 56 Q34 62 28 62" fill="none" stroke="#3A241D" stroke-width="2.4" stroke-linecap="round"/>
     <path d="M28 96 Q34 104 46 104 H134 Q150 104 156 92" fill="none" stroke="#F6EDE2" stroke-width="3" stroke-linecap="round"/>
     <circle cx="90" cy="96" r="3.2" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.2"/>
-    <path d="M60 92 q4-6 8 0 q4-6 8 0" fill="none" stroke="#A8B89A" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M58 93 c4-9 16-9 20-1 c1 5-5 7-7 3 M122 93 c-4-9-16-9-20-1 c-1 5 5 7 7 3" fill="none" stroke="#F6EDE2" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M40 90 q3-5 6 0 M134 90 q3-5 6 0" fill="none" stroke="#A8B89A" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#F6EDE2" stroke="#3A241D" stroke-width=".8"><circle cx="38" cy="109" r="2"/><circle cx="62" cy="109" r="2"/><circle cx="86" cy="109" r="2"/><circle cx="110" cy="109" r="2"/><circle cx="134" cy="109" r="2"/></g>
+    <!-- fenjer -->
+    <path d="M170 82 C180 74 184 62 178 52 q-3-4-6 0" fill="none" stroke="#3A241D" stroke-width="3" stroke-linecap="round"/>
+    <g class="xmas__lantern">
+      <circle class="xmas__glow" cx="172" cy="66" r="14" fill="#F2C55C" opacity=".35"/>
+      <path d="M172 52 V56" stroke="#3A241D" stroke-width="1.6"/>
+      <path d="M166 58 h12 l-2-3 h-8z" fill="#3A241D"/>
+      <rect x="166.5" y="58" width="11" height="14" rx="2" fill="#F2C55C" stroke="#3A241D" stroke-width="1.8"/>
+      <path d="M172 60 v10 M168 65 h8" stroke="#E08A2E" stroke-width="1.2"/>
+      <rect x="165" y="72" width="14" height="3" rx="1.2" fill="#3A241D"/>
+    </g>
   </g>
 
   
@@ -1235,5 +1300,55 @@ body.modal-open{overflow:hidden}
 })();
 </script>
 <!-- ===== BOZICNE SANKE END ===== -->
+<!-- ===== KOLACICI START ===== -->
+<div class="consent" id="consent" role="region" aria-label="Kolačići" hidden>
+  <p>Koristimo kolačiće za analitiku, kako bismo razumeli kako se sajt koristi. Možete ih prihvatiti ili&nbsp;odbiti.</p>
+  <div class="consent__btns">
+    <button class="btn btn--primary" type="button" data-consent="granted">Prihvatam</button>
+    <button class="btn btn--ghost" type="button" data-consent="denied">Odbijam</button>
+  </div>
+</div>
+<script>
+(function(){
+  var box=document.getElementById('consent'), saved=null;
+  try{saved=localStorage.getItem('rafianaConsent')}catch(e){}
+  if(!saved) box.hidden=false;
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('[data-consent]'); if(!b) return;
+    var v=b.getAttribute('data-consent');
+    try{localStorage.setItem('rafianaConsent',v)}catch(err){}
+    if(v==='granted' && window.gtag){gtag('consent','update',{analytics_storage:'granted'});}
+    box.hidden=true;
+  });
+})();
+</script>
+<!-- ===== KOLACICI END ===== -->
+<!-- ===== GA4 DOGADJAJI START ===== -->
+<script>
+/* Praćenje klikova: pozivi, mapa, mail, ponuda */
+(function(){
+  function where(el){
+    var s=el.closest('header,section,footer,dialog');
+    if(!s) return 'ostalo';
+    if(s.tagName==='HEADER') return 'header';
+    if(s.tagName==='FOOTER') return 'footer';
+    return s.id||s.className.split(' ')[0]||s.tagName.toLowerCase();
+  }
+  function send(name,params){ if(window.gtag) gtag('event',name,params||{}); }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a,button'); if(!a) return;
+    var href=a.getAttribute('href')||'';
+    if(href.indexOf('tel:')===0){ send('click_call',{broj:href.replace('tel:',''),mesto:where(a)}); }
+    else if(href.indexOf('mailto:')===0){ send('click_email',{mesto:where(a)}); }
+    else if(a.classList.contains('visit__map')){ send('click_map',{mesto:where(a)}); }
+    else if(href.indexOf('rafiana.rs')>-1){ send('click_rafiana_rs',{mesto:where(a)}); }
+    else if(a.id==='openMenu'){ send('open_ponuda',{kategorija:'sve'}); }
+    else if(a.classList.contains('offer__btn')){
+      var n=a.querySelector('.offer__name'); send('open_ponuda',{kategorija:n?n.textContent.trim():''});
+    }
+  },true);
+})();
+</script>
+<!-- ===== GA4 DOGADJAJI END ===== -->
 </body>
 </html>
