@@ -4,22 +4,24 @@
 <meta charset="UTF-8">
 <script>if('IntersectionObserver' in window)document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>RAFIANA Kikinda – sirova hrana za pse i mačke</title>
-<meta name="description" content="RAFIANA – maloprodaja zamrznute sirove i prerađene hrane za pse i mačke u Kikindi. J. J. Zmaja 56. Pozovite: 060/013 08 06.">
+<title>RAFIANA Kikinda | Sirova hrana za pse i mačke</title>
+<meta name="description" content="RAFIANA, maloprodaja zamrznute sirove i prerađene hrane za pse i mačke u Kikindi. J. J. Zmaja 56. Pozovite: 060/013 08 06.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"%3E%3Cg fill="%234F7F52"%3E%3Cpath d="M32 58c-8.6 0-15.5-4.4-15.5-11.2 0-8.3 7.6-15.8 15.5-15.8s15.5 7.5 15.5 15.8C47.5 53.6 40.6 58 32 58Z"/%3E%3Cellipse cx="11.5" cy="30" rx="6" ry="7.6" transform="rotate%28-22 11.5 30%29"/%3E%3Cellipse cx="23.5" cy="16.5" rx="6.2" ry="8.2" transform="rotate%28-6 23.5 16.5%29"/%3E%3Cellipse cx="40.5" cy="16.5" rx="6.2" ry="8.2" transform="rotate%286 40.5 16.5%29"/%3E%3Cellipse cx="52.5" cy="30" rx="6" ry="7.6" transform="rotate%2822 52.5 30%29"/%3E%3C/g%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="theme-color" content="#3A241D">
+<link rel="canonical" href="https://rafianakikinda.com/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "PetStore", "name": "RAFIANA Kikinda", "description": "Maloprodaja zamrznute sirove i prerađene hrane za pse i mačke u Kikindi.", "url": "https://rafianakikinda.com/", "image": "https://rafianakikinda.com/og-image.jpg", "logo": "https://rafianakikinda.com/apple-touch-icon.png", "telephone": "+381600130806", "address": {"@type": "PostalAddress", "streetAddress": "Jovana Jovanovića Zmaja 56", "addressLocality": "Kikinda", "postalCode": "23300", "addressCountry": "RS"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "17:00"}], "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Jovana+Jovanovi%C4%87a+Zmaja+56%2C+Kikinda%2C+Serbia", "parentOrganization": {"@type": "Organization", "name": "RAFIANA.RS d.o.o.", "url": "https://www.rafiana.rs", "email": "info@rafiana.rs", "telephone": "+38162556236", "address": {"@type": "PostalAddress", "streetAddress": "Moše Pijade bb", "addressLocality": "Jarkovci", "addressCountry": "RS"}}}</script>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="sr_RS">
 <meta property="og:site_name" content="RAFIANA Kikinda">
-<meta property="og:title" content="RAFIANA Kikinda – sirova hrana za pse i mačke">
+<meta property="og:title" content="RAFIANA Kikinda | Sirova hrana za pse i mačke">
 <meta property="og:description" content="Maloprodaja zamrznute sirove i prerađene hrane za pse i mačke u Kikindi. J. J. Zmaja 56.">
 <meta property="og:url" content="https://rafianakikinda.com/">
 <meta property="og:image" content="https://rafianakikinda.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="RAFIANA logo – pas i mačka u šapi, sirova i prerađena hrana za pse i mačke">
+<meta property="og:image:alt" content="RAFIANA logo, pas i mačka u šapi, sirova i prerađena hrana za pse i mačke">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://rafianakikinda.com/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -511,6 +513,45 @@ body.modal-open{overflow:hidden}
   .brand__name{font-size:1.25rem}
   .hero__cta .btn{flex:1 1 100%;justify-content:center}
 }
+/* ===== BOZICNE SANKE START (za uklanjanje obrisati do "BOZICNE SANKE END") ===== */
+.xmas{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
+.xmas__fly{position:absolute;left:0;bottom:4vh;width:clamp(560px,72vw,1300px);transform:translateX(-110%);visibility:hidden}
+.xmas__svg{display:block;width:100%;height:auto;overflow:visible}
+.xmas.is-flying .xmas__fly{visibility:visible;animation:xmasFly var(--xmas-dur,10s) linear forwards}
+.xmas__bob{animation:xmasBob 1.6s ease-in-out infinite}
+.xmas .leg,.xmas__dog,.xmas__tail,.xmas__ear,.xmas__paw,.xmas__hat,.xmas .tw,.xmas__sled{transform-box:fill-box}
+.xmas .leg{transform-origin:50% 8%}
+.xmas .lf,.xmas .lb2{animation:xmasLegA .36s ease-in-out infinite;animation-delay:var(--d,0s)}
+.xmas .lb,.xmas .lf2{animation:xmasLegB .36s ease-in-out infinite;animation-delay:var(--d,0s)}
+.xmas__dog{animation:xmasGallop .36s ease-in-out infinite;animation-delay:var(--d,0s)}
+.xmas__tail{transform-origin:100% 100%;animation:xmasWag .3s ease-in-out infinite alternate}
+.xmas__ear{transform-origin:50% 10%;animation:xmasEar .36s ease-in-out infinite alternate}
+.xmas__sled{transform-origin:50% 100%;animation:xmasSled 1.6s ease-in-out infinite}
+.xmas__paw{transform-origin:30% 90%;animation:xmasWave .7s ease-in-out infinite alternate}
+.xmas__hat{transform-origin:80% 100%;animation:xmasHat .8s ease-in-out infinite alternate}
+.xmas .tw{transform-origin:50% 50%;animation:xmasTwinkle 1.2s ease-in-out infinite}
+.xmas__ribbon{animation:xmasRibbon .6s linear infinite}.xmas__ribbon.r2{animation-duration:.8s}
+.xmas__trail{filter:drop-shadow(0 0 3px rgba(255,253,252,.9))}
+/* animacije rade samo dok sanke lete */
+.xmas:not(.is-flying) *{animation-play-state:paused}
+@keyframes xmasFly{from{transform:translateX(-110%)}to{transform:translateX(100vw)}}
+@keyframes xmasFlyBack{from{transform:translateX(100vw)}to{transform:translateX(-110%)}}
+.xmas.is-back.is-flying .xmas__fly{animation-name:xmasFlyBack}
+.xmas.is-back .xmas__svg{transform:scaleX(-1)}
+@keyframes xmasBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes xmasLegA{0%,100%{transform:rotate(32deg)}50%{transform:rotate(-30deg)}}
+@keyframes xmasLegB{0%,100%{transform:rotate(-30deg)}50%{transform:rotate(32deg)}}
+@keyframes xmasGallop{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-5px) rotate(-3deg)}75%{transform:translateY(-2px) rotate(2deg)}}
+@keyframes xmasWag{from{transform:rotate(-12deg)}to{transform:rotate(14deg)}}
+@keyframes xmasEar{from{transform:rotate(-8deg)}to{transform:rotate(14deg)}}
+@keyframes xmasSled{0%,100%{transform:rotate(0)}50%{transform:rotate(-2.5deg)}}
+@keyframes xmasWave{from{transform:rotate(-20deg)}to{transform:rotate(25deg)}}
+@keyframes xmasHat{from{transform:rotate(-4deg)}to{transform:rotate(6deg)}}
+@keyframes xmasRibbon{to{stroke-dashoffset:-44}}
+@keyframes xmasTwinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+@media (max-width:760px){.xmas__fly{bottom:7vh;width:min(190vw,820px)}}
+@media (prefers-reduced-motion:reduce){.xmas{display:none}}
+/* ===== BOZICNE SANKE END ===== */
 </style>
 </head>
 <body>
@@ -1019,5 +1060,180 @@ body.modal-open{overflow:hidden}
   });
 })();
 </script>
+<!-- ===== BOZICNE SANKE START (za uklanjanje obrisati do "BOZICNE SANKE END") ===== -->
+<div class="xmas" id="xmasSleigh" aria-hidden="true">
+  <div class="xmas__fly"><div class="xmas__bob">
+<svg class="xmas__svg" viewBox="-310 0 890 150" aria-hidden="true" focusable="false">
+  <!-- trag iskrica iza sanki -->
+  <g class="xmas__trail">
+    <path class="xmas__ribbon" d="M-300 96 C-240 120 -190 70 -130 98 S-40 126 14 112" fill="none" stroke="#A8B89A" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 11"/>
+    <path class="xmas__ribbon r2" d="M-280 126 C-220 104 -160 140 -100 118 S-20 96 20 122" fill="none" stroke="#F6EDE2" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 14"/>
+    <path class="tw" style="animation-delay:-0.1s" d="M-130.3 79.0l2.2 4.1 4.1 2.2-4.1 2.2-2.2 4.1-2.2-4.1-4.1-2.2 4.1-2.2z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.05s" d="M-142.4 73.7l2.1 3.8 3.8 2.1-3.8 2.1-2.1 3.8-2.1-3.8-3.8-2.1 3.8-2.1z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-1.16s" d="M-40.6 74.4l2.5 4.7 4.7 2.5-4.7 2.5-2.5 4.7-2.5-4.7-4.7-2.5 4.7-2.5z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-0.81s" d="M-99.0 107.5l2.6 4.8 4.8 2.6-4.8 2.6-2.6 4.8-2.6-4.8-4.8-2.6 4.8-2.6z" fill="#4F7F52"/>
+    <path class="tw" style="animation-delay:-0.41s" d="M-289.0 74.5l1.5 2.8 2.8 1.5-2.8 1.5-1.5 2.8-1.5-2.8-2.8-1.5 2.8-1.5z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-0.25s" d="M-61.1 87.4l2.7 5.0 5.0 2.7-5.0 2.7-2.7 5.0-2.7-5.0-5.0-2.7 5.0-2.7z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.09s" d="M-213.2 94.2l1.7 3.2 3.2 1.7-3.2 1.7-1.7 3.2-1.7-3.2-3.2-1.7 3.2-1.7z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-0.44s" d="M-93.3 111.7l2.3 4.2 4.2 2.3-4.2 2.3-2.3 4.2-2.3-4.2-4.2-2.3 4.2-2.3z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.98s" d="M-166.4 88.5l2.1 4.0 4.0 2.1-4.0 2.1-2.1 4.0-2.1-4.0-4.0-2.1 4.0-2.1z" fill="#4F7F52"/>
+    <path class="tw" style="animation-delay:-1.02s" d="M-197.5 102.8l2.0 3.8 3.8 2.0-3.8 2.0-2.0 3.8-2.0-3.8-3.8-2.0 3.8-2.0z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-1.06s" d="M-289.8 79.8l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3-2.3-1.2 2.3-1.2z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-1.07s" d="M-175.8 72.7l2.0 3.7 3.7 2.0-3.7 2.0-2.0 3.7-2.0-3.7-3.7-2.0 3.7-2.0z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.83s" d="M-267.3 91.1l1.5 2.8 2.8 1.5-2.8 1.5-1.5 2.8-1.5-2.8-2.8-1.5 2.8-1.5z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.66s" d="M-167.2 121.7l2.2 4.1 4.1 2.2-4.1 2.2-2.2 4.1-2.2-4.1-4.1-2.2 4.1-2.2z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <circle class="tw" style="animation-delay:-1.39s" cx="-36.2" cy="119.5" r="3.5" fill="#FFFDFC" stroke="#A8B89A" stroke-width=".8"/>
+    <path class="tw" style="animation-delay:-1.32s" d="M-231.6 126.8l1.5 2.7 2.7 1.5-2.7 1.5-1.5 2.7-1.5-2.7-2.7-1.5 2.7-1.5z" fill="#4F7F52"/>
+    <path class="tw" style="animation-delay:-0.4s" d="M-206.5 102.3l1.5 2.8 2.8 1.5-2.8 1.5-1.5 2.8-1.5-2.8-2.8-1.5 2.8-1.5z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.23s" d="M-151.4 127.1l2.0 3.7 3.7 2.0-3.7 2.0-2.0 3.7-2.0-3.7-3.7-2.0 3.7-2.0z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-0.77s" d="M-116.4 78.4l2.1 4.0 4.0 2.1-4.0 2.1-2.1 4.0-2.1-4.0-4.0-2.1 4.0-2.1z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.32s" d="M-291.2 114.9l1.2 2.2 2.2 1.2-2.2 1.2-1.2 2.2-1.2-2.2-2.2-1.2 2.2-1.2z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-1.16s" d="M-74.0 110.9l2.1 3.8 3.8 2.1-3.8 2.1-2.1 3.8-2.1-3.8-3.8-2.1 3.8-2.1z" fill="#4F7F52"/>
+    <path class="tw" style="animation-delay:-0.85s" d="M-117.7 78.7l2.2 4.1 4.1 2.2-4.1 2.2-2.2 4.1-2.2-4.1-4.1-2.2 4.1-2.2z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-0.92s" d="M-64.2 121.3l2.8 5.2 5.2 2.8-5.2 2.8-2.8 5.2-2.8-5.2-5.2-2.8 5.2-2.8z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.95s" d="M-167.3 123.6l2.2 4.2 4.2 2.2-4.2 2.2-2.2 4.2-2.2-4.2-4.2-2.2 4.2-2.2z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-0.56s" d="M-151.4 94.7l2.0 3.7 3.7 2.0-3.7 2.0-2.0 3.7-2.0-3.7-3.7-2.0 3.7-2.0z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-0.84s" d="M-290.8 100.5l1.0 1.9 1.9 1.0-1.9 1.0-1.0 1.9-1.0-1.9-1.9-1.0 1.9-1.0z" fill="#4F7F52"/>
+    <path class="tw" style="animation-delay:-0.86s" d="M-195.6 103.3l2.1 3.9 3.9 2.1-3.9 2.1-2.1 3.9-2.1-3.9-3.9-2.1 3.9-2.1z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-1.34s" d="M-93.9 92.5l2.4 4.5 4.5 2.4-4.5 2.4-2.4 4.5-2.4-4.5-4.5-2.4 4.5-2.4z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-1.37s" d="M-171.9 77.8l1.9 3.5 3.5 1.9-3.5 1.9-1.9 3.5-1.9-3.5-3.5-1.9 3.5-1.9z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-1.04s" d="M-126.7 78.3l2.3 4.3 4.3 2.3-4.3 2.3-2.3 4.3-2.3-4.3-4.3-2.3 4.3-2.3z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-1.33s" d="M-225.9 104.0l1.4 2.6 2.6 1.4-2.6 1.4-1.4 2.6-1.4-2.6-2.6-1.4 2.6-1.4z" fill="#A8B89A"/>
+    <path class="tw" style="animation-delay:-0.42s" d="M-225.4 127.5l1.8 3.3 3.3 1.8-3.3 1.8-1.8 3.3-1.8-3.3-3.3-1.8 3.3-1.8z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+    <path class="tw" style="animation-delay:-1.27s" d="M-50.0 121.1l2.6 4.7 4.7 2.6-4.7 2.6-2.6 4.7-2.6-4.7-4.7-2.6 4.7-2.6z" fill="#4F7F52"/>
+    <path class="tw" style="animation-delay:-0.89s" d="M-98.9 103.1l2.3 4.2 4.2 2.3-4.2 2.3-2.3 4.2-2.3-4.2-4.2-2.3 4.2-2.3z" fill="#FFFDFC" stroke="#A8B89A" stroke-width="1.4"/>
+  </g>
+
+  <!-- uzde -->
+  <path d="M166 86 C200 80 230 84 256 82" fill="none" stroke="#3A241D" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M256 82 C300 78 330 84 366 82 C410 80 440 84 476 82" fill="none" stroke="#3A241D" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- SANKE -->
+  <g class="xmas__sled">
+    <path d="M14 128 H150 Q176 128 174 108 Q172 96 162 100" fill="none" stroke="#3A241D" stroke-width="4" stroke-linecap="round"/>
+    <path d="M44 112 V128 M126 112 V128" stroke="#3A241D" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- džak sa poklonima -->
+    <path d="M30 82 C24 60 36 42 56 42 C74 42 82 60 76 82 Z" fill="#4F7F52" stroke="#3A241D" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M46 44 C50 38 58 38 62 44" fill="none" stroke="#F6EDE2" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="58" y="34" width="18" height="16" rx="2" fill="#F6EDE2" stroke="#3A241D" stroke-width="2" transform="rotate(12 67 42)"/>
+    <path d="M67 33 V51" stroke="#B23A2E" stroke-width="3" transform="rotate(12 67 42)"/>
+    <!-- mačka -->
+    <g class="xmas__cat">
+      <path d="M93 46 L87 29 L102 40 Z M127 46 L133 29 L118 40 Z" fill="#A59A8F" stroke="#3A241D" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M93 40 L90 33 L97 38 Z M127 40 L130 33 L123 38 Z" fill="#E8A79B"/>
+      <circle cx="110" cy="54" r="17" fill="#A59A8F" stroke="#3A241D" stroke-width="2"/>
+      <path d="M100 51 q3-3 6 0 M114 51 q3-3 6 0" fill="none" stroke="#3A241D" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M108 57 h4 l-2 2.6z" fill="#E07A6E" stroke="#3A241D" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M110 59.5 q-3 3.5-6 1.5 M110 59.5 q3 3.5 6 1.5" fill="none" stroke="#3A241D" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M96 57 h-10 M96 60 l-9 3 M124 57 h10 M124 60 l9 3" stroke="#3A241D" stroke-width="1" stroke-linecap="round"/>
+      <circle cx="101" cy="58" r="2.4" fill="#E8A79B" opacity=".7"/><circle cx="119" cy="58" r="2.4" fill="#E8A79B" opacity=".7"/>
+      <!-- Deda Mrazova kapa -->
+      <g class="xmas__hat">
+        <path d="M99 41 C99 30 101 20 98 12 C108 13 119 24 121 41 Z" fill="#B23A2E" stroke="#3A241D" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="96" cy="11" r="5" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.8"/>
+      </g>
+      <rect x="96" y="37" width="28" height="8" rx="4" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.8"/>
+      <!-- šapica koja maše -->
+      <g class="xmas__paw"><ellipse cx="131" cy="62" rx="5" ry="7" fill="#A59A8F" stroke="#3A241D" stroke-width="2"/></g>
+    </g>
+    <!-- telo sanki -->
+    <path d="M22 72 Q14 112 42 114 H138 Q160 114 166 94 L172 78 Q152 86 132 84 H62 Q42 84 30 66 Z" fill="#B23A2E" stroke="#3A241D" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M22 72 Q10 52 24 46 Q36 42 36 56 Q34 62 28 62" fill="none" stroke="#3A241D" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M28 96 Q34 104 46 104 H134 Q150 104 156 92" fill="none" stroke="#F6EDE2" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="90" cy="96" r="3.2" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.2"/>
+    <path d="M60 92 q4-6 8 0 q4-6 8 0" fill="none" stroke="#A8B89A" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  
+  <g transform="translate(190 40)">
+   <g class="xmas__dog" style="--d:0s">
+    <path d="M18 36 C8 30 6 20 12 10" fill="none" stroke="#3A241D" stroke-width="9" stroke-linecap="round" class="xmas__tail"/>
+    <path d="M18 36 C8 30 6 20 12 10" fill="none" stroke="#D9A25F" stroke-width="5" stroke-linecap="round" class="xmas__tail"/>
+    <rect class="leg lb2" x="28" y="44" width="8" height="32" rx="4" fill="#B97E3F" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lf2" x="64" y="44" width="8" height="32" rx="4" fill="#B97E3F" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lb" x="20" y="44" width="8.5" height="32" rx="4" fill="#D9A25F" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lf" x="56" y="44" width="8.5" height="32" rx="4" fill="#D9A25F" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="46" cy="42" rx="31" ry="15" fill="#D9A25F" stroke="#3A241D" stroke-width="2"/>
+    
+    <path d="M65 29 Q72 42 65 56" fill="none" stroke="#4F7F52" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="70" cy="45" r="3.2" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.3"/>
+    <!-- rogovi -->
+    <path d="M72 15 C70 6 66 2 62 0 M69 8 L63 7 M80 14 C82 5 86 1 91 0 M83 7 L89 8" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="78" cy="26" r="13" fill="#D9A25F" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="89" cy="31" rx="8.5" ry="6.2" fill="#D9A25F" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="91" cy="38.5" rx="2.6" ry="3.6" fill="#D9776B" stroke="#3A241D" stroke-width="1"/>
+    <circle cx="96.5" cy="29" r="2.6" fill="#3A241D"/>
+    <circle cx="81" cy="22" r="2.1" fill="#3A241D"/><circle cx="81.7" cy="21.3" r=".7" fill="#fff"/>
+    <path d="M71 15 C62 17 60 32 66 39 C71 35 73 26 71 15Z" fill="#B97E3F" stroke="#3A241D" stroke-width="2" stroke-linejoin="round" class="xmas__ear"/>
+   </g>
+  </g>
+  <g transform="translate(300 40)">
+   <g class="xmas__dog" style="--d:-0.18s">
+    <path d="M18 36 C8 30 6 20 12 10" fill="none" stroke="#3A241D" stroke-width="9" stroke-linecap="round" class="xmas__tail"/>
+    <path d="M18 36 C8 30 6 20 12 10" fill="none" stroke="#8B5A3C" stroke-width="5" stroke-linecap="round" class="xmas__tail"/>
+    <rect class="leg lb2" x="28" y="44" width="8" height="32" rx="4" fill="#6E4530" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lf2" x="64" y="44" width="8" height="32" rx="4" fill="#6E4530" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lb" x="20" y="44" width="8.5" height="32" rx="4" fill="#8B5A3C" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lf" x="56" y="44" width="8.5" height="32" rx="4" fill="#8B5A3C" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="46" cy="42" rx="31" ry="15" fill="#8B5A3C" stroke="#3A241D" stroke-width="2"/>
+    
+    <path d="M65 29 Q72 42 65 56" fill="none" stroke="#4F7F52" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="70" cy="45" r="3.2" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.3"/>
+    <!-- rogovi -->
+    <path d="M72 15 C70 6 66 2 62 0 M69 8 L63 7 M80 14 C82 5 86 1 91 0 M83 7 L89 8" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="78" cy="26" r="13" fill="#8B5A3C" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="89" cy="31" rx="8.5" ry="6.2" fill="#8B5A3C" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="91" cy="38.5" rx="2.6" ry="3.6" fill="#D9776B" stroke="#3A241D" stroke-width="1"/>
+    <circle cx="96.5" cy="29" r="2.6" fill="#3A241D"/>
+    <circle cx="81" cy="22" r="2.1" fill="#3A241D"/><circle cx="81.7" cy="21.3" r=".7" fill="#fff"/>
+    <path d="M71 15 C62 17 60 32 66 39 C71 35 73 26 71 15Z" fill="#6E4530" stroke="#3A241D" stroke-width="2" stroke-linejoin="round" class="xmas__ear"/>
+   </g>
+  </g>
+  <g transform="translate(410 40)">
+   <g class="xmas__dog" style="--d:-0.09s">
+    <path d="M18 36 C8 30 6 20 12 10" fill="none" stroke="#3A241D" stroke-width="9" stroke-linecap="round" class="xmas__tail"/>
+    <path d="M18 36 C8 30 6 20 12 10" fill="none" stroke="#F4E6D3" stroke-width="5" stroke-linecap="round" class="xmas__tail"/>
+    <rect class="leg lb2" x="28" y="44" width="8" height="32" rx="4" fill="#DCC6AA" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lf2" x="64" y="44" width="8" height="32" rx="4" fill="#DCC6AA" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lb" x="20" y="44" width="8.5" height="32" rx="4" fill="#F4E6D3" stroke="#3A241D" stroke-width="2"/>
+    <rect class="leg lf" x="56" y="44" width="8.5" height="32" rx="4" fill="#F4E6D3" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="46" cy="42" rx="31" ry="15" fill="#F4E6D3" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="36" cy="36" rx="10" ry="7" fill="#B97E3F"/>
+    <path d="M65 29 Q72 42 65 56" fill="none" stroke="#4F7F52" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="70" cy="45" r="3.2" fill="#F6EDE2" stroke="#3A241D" stroke-width="1.3"/>
+    <!-- rogovi -->
+    <path d="M72 15 C70 6 66 2 62 0 M69 8 L63 7 M80 14 C82 5 86 1 91 0 M83 7 L89 8" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="78" cy="26" r="13" fill="#F4E6D3" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="89" cy="31" rx="8.5" ry="6.2" fill="#F4E6D3" stroke="#3A241D" stroke-width="2"/>
+    <ellipse cx="91" cy="38.5" rx="2.6" ry="3.6" fill="#D9776B" stroke="#3A241D" stroke-width="1"/>
+    <circle cx="96.5" cy="29" r="3.6" fill="#C0392B"/>
+    <circle cx="81" cy="22" r="2.1" fill="#3A241D"/><circle cx="81.7" cy="21.3" r=".7" fill="#fff"/>
+    <path d="M71 15 C62 17 60 32 66 39 C71 35 73 26 71 15Z" fill="#DCC6AA" stroke="#3A241D" stroke-width="2" stroke-linejoin="round" class="xmas__ear"/>
+   </g>
+  </g>
+</svg>
+
+
+  </div></div>
+</div>
+<script>
+/* Sanke lete tamo i nazad preko ekrana, sa kratkom pauzom izmedju preleta. */
+(function(){
+  var el=document.getElementById('xmasSleigh'); if(!el) return;
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fly=el.querySelector('.xmas__fly'), timer;
+  function start(){
+    if(document.hidden){timer=setTimeout(start,4000);return}
+    el.style.setProperty('--xmas-dur',(window.innerWidth<760?10:14)+'s');
+    el.classList.remove('is-flying'); void fly.offsetWidth; el.classList.add('is-flying');
+  }
+  fly.addEventListener('animationend',function(e){
+    if(e.target!==fly) return;
+    el.classList.remove('is-flying'); el.classList.toggle('is-back'); clearTimeout(timer); timer=setTimeout(start,1500);
+  });
+  timer=setTimeout(start,1800);
+})();
+</script>
+<!-- ===== BOZICNE SANKE END ===== -->
 </body>
 </html>
